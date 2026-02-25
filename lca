@@ -1,0 +1,4 @@
+#!/bin/bash
+# Local Code Agent launcher
+DIR="$HOME/local-code-agent"
+exec "$DIR/.venv/bin/python3" "$DIR/main.py" "$@"
